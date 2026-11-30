@@ -27,7 +27,9 @@ Ask your agent:
 
 > Pull the assignment data. My email is you@example.com
 
-Use the email you applied with. You will get `assignment-data.csv`.
+Use the email you applied with. You will get a folder called
+`assignment-data` with three CSV files. [DATA.md](DATA.md) explains what is in
+each one.
 
 If you would rather skip the agent for this step, you can run the script
 yourself: `python3 skills/assignment-data/fetch.py you@example.com`
